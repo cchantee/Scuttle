@@ -16,6 +16,8 @@ To investigate this, I developed three versions of the same budgeting applicatio
 
 All three versions share the same core purpose and participant tasks, allowing the research to focus on differences in interface design rather than differences in application functionality.
 
+For reference, and to serve as a fresh slate for each design... the main branch consists of the base application functions without any UI Design.
+
 ## Design Methodology
 
 ### 1. Human-Designed Interface
